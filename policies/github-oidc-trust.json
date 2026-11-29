@@ -11,7 +11,7 @@
       "Condition": {
         "StringEquals": {
           "token.actions.githubusercontent.com:aud": "sts.amazonaws.com",
-          "token.actions.githubusercontent.com:sub": "repo:mureithi111/secure-multi-account-platform:ref:refs/heads/main"
+          "token.actions.githubusercontent.com:sub": "repo:mureithi111@72928253/secure-multi-account-platform@1476307281:ref:refs/heads/main"
         }
       }
     }
