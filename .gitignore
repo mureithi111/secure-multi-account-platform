@@ -1,0 +1,20 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+.aws/
+credentials
+*.pem
+*.key
+
+# Terraform and CDK generated files
+*.tfstate
+*.tfstate.*
+.terraform/
+cdk.out/
+
+# Dependencies and local files
+node_modules/
+.DS_Store
+__pycache__/
+*.pyc

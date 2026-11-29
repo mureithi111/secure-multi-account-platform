@@ -1,0 +1,40 @@
+name: Deploy to AWS S3 using OIDC
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  deploy:
+    name: Deploy artifact to AWS
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Configure AWS credentials using OIDC
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::345549356290:role/DevOpsEngineer
+          aws-region: us-east-1
+
+      - name: Verify AWS identity
+        run: aws sts get-caller-identity
+
+      - name: Deploy artifact to S3
+        run: |
+          aws s3 cp deployment/index.html \
+            s3://secure-multi-account-platform-deploy-345549356290-us-east-1/index.html
+
+      - name: Verify deployment
+        run: |
+          aws s3api head-object \
+            --bucket secure-multi-account-platform-deploy-345549356290-us-east-1 \
+            --key index.html

@@ -1,0 +1,54 @@
+{
+    "EvaluationResults": [
+        {
+            "EvalActionName": "s3:DeleteBucket",
+            "EvalResourceName": "arn:aws:s3:::secure-multi-account-platform-deploy-345549356290-us-east-1",
+            "EvalDecision": "explicitDeny",
+            "MatchedStatements": [
+                {
+                    "SourcePolicyId": "DevOpsS3PermissionBoundary",
+                    "SourcePolicyType": "Permissions Boundary Policy",
+                    "StartPosition": {
+                        "Line": 9,
+                        "Column": 6
+                    },
+                    "EndPosition": {
+                        "Line": 19,
+                        "Column": 6
+                    }
+                }
+            ],
+            "MissingContextValues": [],
+            "OrganizationsDecisionDetail": {
+                "AllowedByOrganizations": true
+            },
+            "PermissionsBoundaryDecisionDetail": {
+                "AllowedByPermissionsBoundary": false
+            },
+            "EvalDecisionDetails": {},
+            "ResourceSpecificResults": [
+                {
+                    "EvalResourceName": "arn:aws:s3:::secure-multi-account-platform-deploy-345549356290-us-east-1",
+                    "EvalResourceDecision": "explicitDeny",
+                    "MatchedStatements": [
+                        {
+                            "SourcePolicyId": "DevOpsS3PermissionBoundary",
+                            "SourcePolicyType": "Permissions Boundary Policy",
+                            "StartPosition": {
+                                "Line": 9,
+                                "Column": 6
+                            },
+                            "EndPosition": {
+                                "Line": 19,
+                                "Column": 6
+                            }
+                        }
+                    ],
+                    "PermissionsBoundaryDecisionDetail": {
+                        "AllowedByPermissionsBoundary": false
+                    }
+                }
+            ]
+        }
+    ]
+}

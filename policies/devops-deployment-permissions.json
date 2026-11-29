@@ -1,0 +1,23 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AllowDeploymentBucketListing",
+      "Effect": "Allow",
+      "Action": [
+        "s3:ListBucket",
+        "s3:GetBucketLocation"
+      ],
+      "Resource": "arn:aws:s3:::secure-multi-account-platform-deploy-345549356290-us-east-1"
+    },
+    {
+      "Sid": "AllowDeploymentArtifactOperations",
+      "Effect": "Allow",
+      "Action": [
+        "s3:PutObject",
+        "s3:GetObject"
+      ],
+      "Resource": "arn:aws:s3:::secure-multi-account-platform-deploy-345549356290-us-east-1/*"
+    }
+  ]
+}
