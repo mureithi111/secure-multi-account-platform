@@ -31,6 +31,8 @@ using preventive, detective and responsive security controls.
 - [Final Project Report](docs/final-project-report.md)
 - [Implementation Evidence](docs/evidence/)
 
+![AWS Organizations foundation](Secure Multi-Account AWS Architecture.png)
+
 ## Project Structure
 
 - `.github/workflows/` — GitHub Actions deployment workflow.
