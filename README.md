@@ -146,16 +146,6 @@ from the AWS console and application security tests.
 
 ![Browser certificate validation](screenshots/phase-6/browser-certificate-validation.png)
 
-## Final Notes
-
-This repository contains the implementation documentation,
-validation evidence and screenshots for the capstone project.
-
-The architecture and final report explain the implemented
-controls, test results and outstanding limitations.
-
-All screenshot references use repository-relative paths.
-
 ### Phase 7 — Integration Validation
 
 ![AWS Config compliance](screenshots/phase-7/config-compliance.png)
@@ -167,3 +157,15 @@ All screenshot references use repository-relative paths.
 ![GitHub OIDC deployment](screenshots/phase-7/github-oidc-deployment.png)
 
 ![GitHub OIDC deployment additional view](screenshots/phase-7/github-oidc-deployment-1.png)
+
+
+## Final Notes
+
+This repository contains the implementation documentation,
+validation evidence and screenshots for the capstone project.
+
+The architecture and final report explain the implemented
+controls, test results and outstanding limitations.
+
+All screenshot references use repository-relative paths.
+
