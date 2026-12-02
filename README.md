@@ -31,7 +31,11 @@ using preventive, detective and responsive security controls.
 - [Final Project Report](docs/final-project-report.md)
 - [Implementation Evidence](docs/evidence/)
 
-![AWS Organizations foundation](Secure Multi-Account AWS Architecture.png)
+---
+
+![AWS Organizations foundation](/Secure%20Multi-Account%20AWS%20Architecture.png)
+
+---
 
 ## Project Structure
 
