@@ -1,0 +1,32 @@
+[
+    {
+        "InstanceId": "i-0ab7a887a4c060f82",
+        "State": "running",
+        "Tags": [
+            {
+                "Key": "IsolationReason",
+                "Value": "GuardDutyHighSeverityFinding"
+            },
+            {
+                "Key": "IsolationFindingId",
+                "Value": "capstone-ec2-isolation-test-001"
+            },
+            {
+                "Key": "IsolationStatus",
+                "Value": "ISOLATED"
+            },
+            {
+                "Key": "Project",
+                "Value": "secure-multi-account-platform"
+            },
+            {
+                "Key": "IsolationEligible",
+                "Value": "true"
+            },
+            {
+                "Key": "IsolationTimestamp",
+                "Value": "2026-11-29T18:14:35.509332+00:00"
+            }
+        ]
+    }
+]

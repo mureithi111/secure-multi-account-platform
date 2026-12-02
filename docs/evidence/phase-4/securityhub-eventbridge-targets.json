@@ -1,0 +1,8 @@
+{
+    "Targets": [
+        {
+            "Id": "SecurityHubFindingsToSNS",
+            "Arn": "arn:aws:sns:us-east-1:345549356290:secure-platform-security-incidents"
+        }
+    ]
+}

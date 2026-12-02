@@ -1,0 +1,8 @@
+{
+  "name": "secure-platform-config-delivery",
+  "s3BucketName": "event-driven-auto-remediation-config-345549356290-us-east-1",
+  "s3KeyPrefix": "config-history",
+  "configSnapshotDeliveryProperties": {
+    "deliveryFrequency": "TwentyFour_Hours"
+  }
+}

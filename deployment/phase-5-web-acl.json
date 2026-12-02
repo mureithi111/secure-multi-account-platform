@@ -1,0 +1,52 @@
+{
+  "Name": "SecurePlatformAppWebACL",
+  "Scope": "REGIONAL",
+  "DefaultAction": {
+    "Allow": {}
+  },
+  "Description": "Phase 5 application protection with AWS managed common rules and IP rate limiting",
+  "Rules": [
+    {
+      "Name": "AWSManagedCommonRuleSet",
+      "Priority": 0,
+      "OverrideAction": {
+        "None": {}
+      },
+      "Statement": {
+        "ManagedRuleGroupStatement": {
+          "VendorName": "AWS",
+          "Name": "AWSManagedRulesCommonRuleSet"
+        }
+      },
+      "VisibilityConfig": {
+        "SampledRequestsEnabled": true,
+        "CloudWatchMetricsEnabled": true,
+        "MetricName": "AWSManagedCommonRuleSet"
+      }
+    },
+    {
+      "Name": "RateLimit100RequestsPer5Minutes",
+      "Priority": 1,
+      "Action": {
+        "Block": {}
+      },
+      "Statement": {
+        "RateBasedStatement": {
+          "Limit": 100,
+          "EvaluationWindowSec": 300,
+          "AggregateKeyType": "IP"
+        }
+      },
+      "VisibilityConfig": {
+        "SampledRequestsEnabled": true,
+        "CloudWatchMetricsEnabled": true,
+        "MetricName": "RateLimit100RequestsPer5Minutes"
+      }
+    }
+  ],
+  "VisibilityConfig": {
+    "SampledRequestsEnabled": true,
+    "CloudWatchMetricsEnabled": true,
+    "MetricName": "SecurePlatformAppWebACL"
+  }
+}

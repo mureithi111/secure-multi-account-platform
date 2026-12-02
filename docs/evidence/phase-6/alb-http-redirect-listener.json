@@ -1,0 +1,23 @@
+{
+    "Listeners": [
+        {
+            "ListenerArn": "arn:aws:elasticloadbalancing:us-east-1:345549356290:listener/app/secure-platform-app-alb/16ed1f54a0d80a58/93e004881371626c",
+            "LoadBalancerArn": "arn:aws:elasticloadbalancing:us-east-1:345549356290:loadbalancer/app/secure-platform-app-alb/16ed1f54a0d80a58",
+            "Port": 80,
+            "Protocol": "HTTP",
+            "DefaultActions": [
+                {
+                    "Type": "redirect",
+                    "RedirectConfig": {
+                        "Protocol": "HTTPS",
+                        "Port": "443",
+                        "Host": "#{host}",
+                        "Path": "/#{path}",
+                        "Query": "#{query}",
+                        "StatusCode": "HTTP_301"
+                    }
+                }
+            ]
+        }
+    ]
+}

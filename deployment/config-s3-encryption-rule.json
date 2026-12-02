@@ -1,0 +1,8 @@
+{
+  "ConfigRuleName": "secure-platform-s3-encryption-check",
+  "Description": "Checks whether S3 buckets have server-side encryption enabled.",
+  "Source": {
+    "Owner": "AWS",
+    "SourceIdentifier": "S3_BUCKET_SERVER_SIDE_ENCRYPTION_ENABLED"
+  }
+}

@@ -1,0 +1,11 @@
+{
+    "Aliases": [
+        {
+            "AliasName": "alias/secure-platform-encryption",
+            "AliasArn": "arn:aws:kms:us-east-1:345549356290:alias/secure-platform-encryption",
+            "TargetKeyId": "9c691184-c032-4d1c-b9ef-6578dab84f96",
+            "CreationDate": "2026-12-01T08:38:46.114000+03:00",
+            "LastUpdatedDate": "2026-12-01T08:38:46.114000+03:00"
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "ComplianceByConfigRules": [
+        {
+            "ConfigRuleName": "secure-platform-s3-encryption-check",
+            "Compliance": {
+                "ComplianceType": "COMPLIANT"
+            }
+        }
+    ]
+}

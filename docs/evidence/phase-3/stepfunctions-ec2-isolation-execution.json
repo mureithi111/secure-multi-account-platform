@@ -1,0 +1,19 @@
+{
+    "executionArn": "arn:aws:states:us-east-1:345549356290:execution:SecurePlatformIncidentResponse:ec2-isolation-workflow-test-001",
+    "stateMachineArn": "arn:aws:states:us-east-1:345549356290:stateMachine:SecurePlatformIncidentResponse",
+    "name": "ec2-isolation-workflow-test-001",
+    "status": "SUCCEEDED",
+    "startDate": "2026-11-29T21:14:35.362000+03:00",
+    "stopDate": "2026-11-29T21:14:36.386000+03:00",
+    "input": "{\n  \"version\": \"0\",\n  \"id\": \"capstone-ec2-isolation-event-001\",\n  \"detail-type\": \"GuardDuty Finding\",\n  \"source\": \"aws.guardduty\",\n  \"account\": \"345549356290\",\n  \"time\": \"2026-11-29T17:30:00Z\",\n  \"region\": \"us-east-1\",\n  \"detail\": {\n    \"id\": \"capstone-ec2-isolation-test-001\",\n    \"type\": \"UnauthorizedAccess:EC2/SSHBruteForce\",\n    \"severity\": 8.0,\n    \"title\": \"Capstone synthetic high-severity EC2 isolation test\",\n    \"accountId\": \"345549356290\",\n    \"region\": \"us-east-1\",\n    \"resource\": {\n      \"resourceType\": \"Instance\",\n      \"instanceDetails\": {\n        \"instanceId\": \"i-0ab7a887a4c060f82\"\n      }\n    }\n  }\n}\n",
+    "inputDetails": {
+        "included": true
+    },
+    "output": "{\"status\":\"processed\",\"finding_id\":\"capstone-ec2-isolation-test-001\",\"severity\":8.0,\"isolation\":{\"status\":\"ISOLATED\",\"instance_id\":\"i-0ab7a887a4c060f82\",\"method\":\"Tag-based isolation marker\",\"network_traffic_blocked\":false},\"s3_bucket\":\"secure-multi-account-platform-incidents-345549356290-us-east-1\",\"s3_key\":\"guardduty-findings/2026/11/29/capstone-ec2-isolation-test-001.json\",\"notification\":\"published\"}",
+    "outputDetails": {
+        "included": true
+    },
+    "redriveCount": 0,
+    "redriveStatus": "NOT_REDRIVABLE",
+    "redriveStatusReason": "Execution is SUCCEEDED and cannot be redriven"
+}

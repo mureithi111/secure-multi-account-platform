@@ -1,0 +1,17 @@
+{
+  "version": "0",
+  "id": "capstone-test-event-001",
+  "detail-type": "GuardDuty Finding",
+  "source": "aws.guardduty",
+  "account": "345549356290",
+  "time": "2026-11-29T10:00:00Z",
+  "region": "us-east-1",
+  "detail": {
+    "id": "capstone-test-high-severity-001",
+    "title": "Capstone Simulated High Severity Finding",
+    "severity": 8.0,
+    "accountId": "345549356290",
+    "region": "us-east-1",
+    "type": "Recon:EC2/PortProbeUnprotectedPort"
+  }
+}

@@ -1,0 +1,41 @@
+[
+    {
+        "Name": "SecurePlatform-App-ALB-SG",
+        "ID": "sg-052d0bdcc1e3368b7",
+        "Ingress": [
+            {
+                "IpProtocol": "tcp",
+                "FromPort": 80,
+                "ToPort": 80,
+                "UserIdGroupPairs": [],
+                "IpRanges": [
+                    {
+                        "CidrIp": "0.0.0.0/0"
+                    }
+                ],
+                "Ipv6Ranges": [],
+                "PrefixListIds": []
+            }
+        ]
+    },
+    {
+        "Name": "SecurePlatform-App-EC2-SG",
+        "ID": "sg-08953dc46889dffad",
+        "Ingress": [
+            {
+                "IpProtocol": "tcp",
+                "FromPort": 80,
+                "ToPort": 80,
+                "UserIdGroupPairs": [
+                    {
+                        "UserId": "345549356290",
+                        "GroupId": "sg-052d0bdcc1e3368b7"
+                    }
+                ],
+                "IpRanges": [],
+                "Ipv6Ranges": [],
+                "PrefixListIds": []
+            }
+        ]
+    }
+]

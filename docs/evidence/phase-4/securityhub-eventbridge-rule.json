@@ -1,0 +1,9 @@
+{
+    "Name": "secure-platform-securityhub-high-severity",
+    "Arn": "arn:aws:events:us-east-1:345549356290:rule/secure-platform-securityhub-high-severity",
+    "EventPattern": "{\n  \"source\": [\"aws.securityhub\"],\n  \"detail-type\": [\"Security Hub Findings - Imported\"],\n  \"detail\": {\n    \"findings\": {\n      \"Severity\": {\n        \"Label\": [\"HIGH\", \"CRITICAL\"]\n      },\n      \"Workflow\": {\n        \"Status\": [\"NEW\"]\n      },\n      \"RecordState\": [\"ACTIVE\"]\n    }\n  }\n}\n",
+    "State": "ENABLED",
+    "Description": "Route new HIGH and CRITICAL Security Hub findings to security incident notifications",
+    "EventBusName": "default",
+    "CreatedBy": "345549356290"
+}

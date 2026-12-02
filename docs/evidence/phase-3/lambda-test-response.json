@@ -1,0 +1,1 @@
+{"status": "processed", "finding_id": "capstone-test-high-severity-001", "severity": 8.0, "s3_bucket": "secure-multi-account-platform-incidents-345549356290-us-east-1", "s3_key": "guardduty-findings/2026/11/29/capstone-test-high-severity-001.json", "notification": "published"}

@@ -1,0 +1,11 @@
+{
+  "name": "secure-platform-config-recorder",
+  "roleARN": "arn:aws:iam::345549356290:role/aws-service-role/config.amazonaws.com/AWSServiceRoleForConfig",
+  "recordingGroup": {
+    "allSupported": false,
+    "includeGlobalResourceTypes": false,
+    "resourceTypes": [
+      "AWS::S3::Bucket"
+    ]
+  }
+}

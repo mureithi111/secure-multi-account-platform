@@ -1,0 +1,21 @@
+{
+    "KeyMetadata": {
+        "AWSAccountId": "345549356290",
+        "KeyId": "9c691184-c032-4d1c-b9ef-6578dab84f96",
+        "Arn": "arn:aws:kms:us-east-1:345549356290:key/9c691184-c032-4d1c-b9ef-6578dab84f96",
+        "CreationDate": "2026-12-01T08:33:26.362000+03:00",
+        "Enabled": true,
+        "Description": "Customer-managed encryption key for Secure Multi-Account Cloud Platform",
+        "KeyUsage": "ENCRYPT_DECRYPT",
+        "KeyState": "Enabled",
+        "Origin": "AWS_KMS",
+        "KeyManager": "CUSTOMER",
+        "CustomerMasterKeySpec": "SYMMETRIC_DEFAULT",
+        "KeySpec": "SYMMETRIC_DEFAULT",
+        "EncryptionAlgorithms": [
+            "SYMMETRIC_DEFAULT"
+        ],
+        "MultiRegion": false,
+        "CurrentKeyMaterialId": "9a68944c15d4d97a77c2851da3873ec6f5402ddda75a4de38901c9fde78daf6a"
+    }
+}

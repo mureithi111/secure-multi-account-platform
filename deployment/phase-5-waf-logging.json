@@ -1,0 +1,6 @@
+{
+  "ResourceArn": "arn:aws:wafv2:us-east-1:345549356290:regional/webacl/SecurePlatformAppWebACL/acbc68bf-b6f3-46e8-ba26-a1819e4617ac",
+  "LogDestinationConfigs": [
+    "arn:aws:logs:us-east-1:345549356290:log-group:aws-waf-logs-secure-platform-app:*"
+  ]
+}

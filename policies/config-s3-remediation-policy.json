@@ -1,0 +1,21 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "InspectBucketEncryption",
+      "Effect": "Allow",
+      "Action": [
+        "s3:GetEncryptionConfiguration"
+      ],
+      "Resource": "arn:aws:s3:::*"
+    },
+    {
+      "Sid": "EnableBucketEncryption",
+      "Effect": "Allow",
+      "Action": [
+        "s3:PutEncryptionConfiguration"
+      ],
+      "Resource": "arn:aws:s3:::*"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+    "executions": [
+        {
+            "executionArn": "arn:aws:states:us-east-1:345549356290:execution:SecurePlatformIncidentResponse:ec2-isolation-workflow-test-001",
+            "stateMachineArn": "arn:aws:states:us-east-1:345549356290:stateMachine:SecurePlatformIncidentResponse",
+            "name": "ec2-isolation-workflow-test-001",
+            "status": "SUCCEEDED",
+            "startDate": "2026-11-29T21:14:35.362000+03:00",
+            "stopDate": "2026-11-29T21:14:36.386000+03:00",
+            "redriveCount": 0
+        },
+        {
+            "executionArn": "arn:aws:states:us-east-1:345549356290:execution:SecurePlatformIncidentResponse:a55a024e-dc2f-4c97-cd2a-82578e9f3aa9_e70ad205-c788-f572-4d63-35f65585f79b",
+            "stateMachineArn": "arn:aws:states:us-east-1:345549356290:stateMachine:SecurePlatformIncidentResponse",
+            "name": "a55a024e-dc2f-4c97-cd2a-82578e9f3aa9_e70ad205-c788-f572-4d63-35f65585f79b",
+            "status": "SUCCEEDED",
+            "startDate": "2026-11-29T14:42:25.330000+03:00",
+            "stopDate": "2026-11-29T14:42:26.587000+03:00",
+            "redriveCount": 0
+        },
+        {
+            "executionArn": "arn:aws:states:us-east-1:345549356290:execution:SecurePlatformIncidentResponse:incident-test-001",
+            "stateMachineArn": "arn:aws:states:us-east-1:345549356290:stateMachine:SecurePlatformIncidentResponse",
+            "name": "incident-test-001",
+            "status": "SUCCEEDED",
+            "startDate": "2026-11-29T14:12:56.244000+03:00",
+            "stopDate": "2026-11-29T14:12:57.300000+03:00",
+            "redriveCount": 0
+        }
+    ]
+}

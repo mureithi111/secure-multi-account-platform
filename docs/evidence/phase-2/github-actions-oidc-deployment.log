@@ -1,0 +1,181 @@
+Deploy artifact to AWS	Set up job	﻿2026-11-29T07:57:02.1812037Z Current runner version: '2.338.2'
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1834512Z ##[group]Runner Image Provisioner
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1835298Z Hosted Compute Agent
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1835806Z Version: 20261111.635
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1836327Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1836966Z Build Date: 2026-11-11T01:49:01Z
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1837558Z Worker ID: {5b94d950-d7cd-4e40-84e3-214a56a4bd3b}
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1838198Z Region: westus2
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1838669Z Cloud: Azure
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1839131Z ##[endgroup]
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1840261Z ##[group]Operating System
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1840815Z Ubuntu
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1841250Z 26.04.1
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1841736Z LTS
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1842333Z ##[endgroup]
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1842825Z ##[group]Runner Image
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1843372Z Image: ubuntu-26.04
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1843854Z Version: 20261122.9.1
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1844773Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1846158Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1846976Z ##[endgroup]
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1848214Z ##[group]GITHUB_TOKEN Permissions
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1849966Z Contents: read
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1850457Z Metadata: read
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1851037Z ##[endgroup]
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1853070Z Secret source: Actions
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1854132Z Cache mode: write
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.1854750Z Prepare workflow directory
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.2144757Z Prepare all required actions
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.2197241Z Getting action download info
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.5601383Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.6427324Z Download action repository 'aws-actions/configure-aws-credentials@v4' (SHA:7474bc4690e29a8392af63c5b98e7449536d5c3a)
+Deploy artifact to AWS	Set up job	2026-11-29T07:57:02.9083859Z Complete job name: Deploy artifact to AWS
+Deploy artifact to AWS	Checkout repository	﻿2026-11-29T07:57:02.9755786Z ##[group]Run actions/checkout@v4
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:02.9756508Z with:
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:02.9756944Z   repository: mureithi111/secure-multi-account-platform
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:02.9760317Z   token: ***
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:02.9760687Z   ssh-strict: true
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:02.9761048Z   ssh-user: git
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:02.9761411Z   persist-credentials: true
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:02.9761955Z   clean: true
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:02.9762328Z   sparse-checkout-cone-mode: true
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:02.9762745Z   fetch-depth: 1
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:02.9763140Z   fetch-tags: false
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:02.9763503Z   show-progress: true
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:02.9763871Z   lfs: false
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:02.9764206Z   submodules: false
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:02.9764565Z   set-safe-directory: true
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:02.9764968Z   allow-unsafe-pr-checkout: false
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:02.9765538Z ##[endgroup]
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2239880Z Syncing repository: mureithi111/secure-multi-account-platform
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2243826Z ##[group]Getting Git version info
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2245937Z Working directory is '/home/runner/work/secure-multi-account-platform/secure-multi-account-platform'
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2249624Z [command]/usr/bin/git version
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2268896Z git version 2.56.1
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2291276Z ##[endgroup]
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2307631Z Temporarily overriding HOME='/home/runner/work/_temp/85fc7fb0-e028-472a-9b80-2185c3b9d724' before making global git config changes
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2310046Z Adding repository directory to the temporary git global config as a safe directory
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2315464Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/secure-multi-account-platform/secure-multi-account-platform
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2392733Z Deleting the contents of '/home/runner/work/secure-multi-account-platform/secure-multi-account-platform'
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2398660Z ##[group]Initializing the repository
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2403968Z [command]/usr/bin/git init /home/runner/work/secure-multi-account-platform/secure-multi-account-platform
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2537790Z hint: Using 'master' as the name for the initial branch. This default branch name
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2539708Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2541249Z hint: to use in all of your new repositories, which will suppress this warning,
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2543048Z hint: call:
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2544216Z hint:
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2545194Z hint: 	git config --global init.defaultBranch <name>
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2551035Z hint:
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2553188Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2558626Z hint: 'development'. The just-created branch can be renamed via this command:
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2563745Z hint:
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2565667Z hint: 	git branch -m <name>
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2569963Z hint:
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2573353Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2578815Z Initialized empty Git repository in /home/runner/work/secure-multi-account-platform/secure-multi-account-platform/.git/
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2601011Z [command]/usr/bin/git remote add origin https://github.com/mureithi111/secure-multi-account-platform
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2670027Z ##[endgroup]
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2671760Z ##[group]Disabling automatic garbage collection
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2675680Z [command]/usr/bin/git config --local gc.auto 0
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2725476Z ##[endgroup]
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2727791Z ##[group]Setting up auth
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2731044Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.2801249Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.3230924Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.3262683Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.3507023Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.3538887Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.3784795Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.3828332Z ##[endgroup]
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.3829101Z ##[group]Fetching the repository
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.3838260Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +9866a871d92fcefd8beab8d0eaf1a905fe76e1b0:refs/remotes/origin/main
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.7186830Z From https://github.com/mureithi111/secure-multi-account-platform
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.7187845Z  * [new ref]         9866a871d92fcefd8beab8d0eaf1a905fe76e1b0 -> origin/main
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.7190809Z ##[endgroup]
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.7191493Z ##[group]Determining the checkout info
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.7193350Z ##[endgroup]
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.7198404Z [command]/usr/bin/git sparse-checkout disable
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.7249730Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.7276530Z ##[group]Checking out the ref
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.7279219Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.7361254Z Switched to a new branch 'main'
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.7366102Z branch 'main' set up to track 'origin/main'.
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.7370862Z ##[endgroup]
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.7410435Z [command]/usr/bin/git log -1 --format=%H
+Deploy artifact to AWS	Checkout repository	2026-11-29T07:57:03.7432010Z 9866a871d92fcefd8beab8d0eaf1a905fe76e1b0
+Deploy artifact to AWS	Configure AWS credentials using OIDC	﻿2026-11-29T07:57:03.7690579Z ##[group]Run aws-actions/configure-aws-credentials@v4
+Deploy artifact to AWS	Configure AWS credentials using OIDC	2026-11-29T07:57:03.7691190Z with:
+Deploy artifact to AWS	Configure AWS credentials using OIDC	2026-11-29T07:57:03.7691971Z   role-to-assume: arn:aws:iam::345549356290:role/DevOpsEngineer
+Deploy artifact to AWS	Configure AWS credentials using OIDC	2026-11-29T07:57:03.7692569Z   aws-region: us-east-1
+Deploy artifact to AWS	Configure AWS credentials using OIDC	2026-11-29T07:57:03.7692999Z   audience: sts.amazonaws.com
+Deploy artifact to AWS	Configure AWS credentials using OIDC	2026-11-29T07:57:03.7693460Z   output-env-credentials: true
+Deploy artifact to AWS	Configure AWS credentials using OIDC	2026-11-29T07:57:03.7693905Z ##[endgroup]
+Deploy artifact to AWS	Configure AWS credentials using OIDC	2026-11-29T07:57:04.1622472Z Assuming role with OIDC
+Deploy artifact to AWS	Configure AWS credentials using OIDC	2026-11-29T07:57:04.4186286Z Authenticated as assumedRoleId AROAVA5CYXUBEESDM2GFC:GitHubActions
+Deploy artifact to AWS	Verify AWS identity	﻿2026-11-29T07:57:04.5130308Z ##[group]Run aws sts get-caller-identity
+Deploy artifact to AWS	Verify AWS identity	2026-11-29T07:57:04.5131712Z [36;1maws sts get-caller-identity[0m
+Deploy artifact to AWS	Verify AWS identity	2026-11-29T07:57:04.5167035Z shell: /usr/bin/bash -e {0}
+Deploy artifact to AWS	Verify AWS identity	2026-11-29T07:57:04.5168032Z env:
+Deploy artifact to AWS	Verify AWS identity	2026-11-29T07:57:04.5168831Z   AWS_DEFAULT_REGION: us-east-1
+Deploy artifact to AWS	Verify AWS identity	2026-11-29T07:57:04.5169842Z   AWS_REGION: us-east-1
+Deploy artifact to AWS	Verify AWS identity	2026-11-29T07:57:04.5171088Z   AWS_ACCESS_KEY_ID: ***
+Deploy artifact to AWS	Verify AWS identity	2026-11-29T07:57:04.5172580Z   AWS_SECRET_ACCESS_KEY: ***
+Deploy artifact to AWS	Verify AWS identity	2026-11-29T07:57:04.5192019Z   AWS_SESSION_TOKEN: ***
+Deploy artifact to AWS	Verify AWS identity	2026-11-29T07:57:04.5192981Z ##[endgroup]
+Deploy artifact to AWS	Verify AWS identity	2026-11-29T07:57:08.5781052Z {
+Deploy artifact to AWS	Verify AWS identity	2026-11-29T07:57:08.5782157Z     "UserId": "AROAVA5CYXUBEESDM2GFC:GitHubActions",
+Deploy artifact to AWS	Verify AWS identity	2026-11-29T07:57:08.5782501Z     "Account": "345549356290",
+Deploy artifact to AWS	Verify AWS identity	2026-11-29T07:57:08.5786547Z     "Arn": "arn:aws:sts::345549356290:assumed-role/DevOpsEngineer/GitHubActions"
+Deploy artifact to AWS	Verify AWS identity	2026-11-29T07:57:08.5786946Z }
+Deploy artifact to AWS	Deploy artifact to S3	﻿2026-11-29T07:57:08.6512412Z ##[group]Run aws s3 cp deployment/index.html \
+Deploy artifact to AWS	Deploy artifact to S3	2026-11-29T07:57:08.6512809Z [36;1maws s3 cp deployment/index.html \[0m
+Deploy artifact to AWS	Deploy artifact to S3	2026-11-29T07:57:08.6513338Z [36;1m  s3://secure-multi-account-platform-deploy-345549356290-us-east-1/index.html[0m
+Deploy artifact to AWS	Deploy artifact to S3	2026-11-29T07:57:08.6545794Z shell: /usr/bin/bash -e {0}
+Deploy artifact to AWS	Deploy artifact to S3	2026-11-29T07:57:08.6546042Z env:
+Deploy artifact to AWS	Deploy artifact to S3	2026-11-29T07:57:08.6546241Z   AWS_DEFAULT_REGION: us-east-1
+Deploy artifact to AWS	Deploy artifact to S3	2026-11-29T07:57:08.6546480Z   AWS_REGION: us-east-1
+Deploy artifact to AWS	Deploy artifact to S3	2026-11-29T07:57:08.6546811Z   AWS_ACCESS_KEY_ID: ***
+Deploy artifact to AWS	Deploy artifact to S3	2026-11-29T07:57:08.6547111Z   AWS_SECRET_ACCESS_KEY: ***
+Deploy artifact to AWS	Deploy artifact to S3	2026-11-29T07:57:08.6551167Z   AWS_SESSION_TOKEN: ***
+Deploy artifact to AWS	Deploy artifact to S3	2026-11-29T07:57:08.6551388Z ##[endgroup]
+Deploy artifact to AWS	Deploy artifact to S3	2026-11-29T07:57:09.6033959Z Completed 403 Bytes/403 Bytes (1.0 KiB/s) with 1 file(s) remaining
+Deploy artifact to AWS	Deploy artifact to S3	2026-11-29T07:57:09.6034778Z upload: deployment/index.html to s3://secure-multi-account-platform-deploy-345549356290-us-east-1/index.html
+Deploy artifact to AWS	Verify deployment	﻿2026-11-29T07:57:09.7088314Z ##[group]Run aws s3api head-object \
+Deploy artifact to AWS	Verify deployment	2026-11-29T07:57:09.7088633Z [36;1maws s3api head-object \[0m
+Deploy artifact to AWS	Verify deployment	2026-11-29T07:57:09.7089006Z [36;1m  --bucket secure-multi-account-platform-deploy-345549356290-us-east-1 \[0m
+Deploy artifact to AWS	Verify deployment	2026-11-29T07:57:09.7089389Z [36;1m  --key index.html[0m
+Deploy artifact to AWS	Verify deployment	2026-11-29T07:57:09.7118368Z shell: /usr/bin/bash -e {0}
+Deploy artifact to AWS	Verify deployment	2026-11-29T07:57:09.7118603Z env:
+Deploy artifact to AWS	Verify deployment	2026-11-29T07:57:09.7118783Z   AWS_DEFAULT_REGION: us-east-1
+Deploy artifact to AWS	Verify deployment	2026-11-29T07:57:09.7119012Z   AWS_REGION: us-east-1
+Deploy artifact to AWS	Verify deployment	2026-11-29T07:57:09.7119321Z   AWS_ACCESS_KEY_ID: ***
+Deploy artifact to AWS	Verify deployment	2026-11-29T07:57:09.7119610Z   AWS_SECRET_ACCESS_KEY: ***
+Deploy artifact to AWS	Verify deployment	2026-11-29T07:57:09.7123835Z   AWS_SESSION_TOKEN: ***
+Deploy artifact to AWS	Verify deployment	2026-11-29T07:57:09.7124072Z ##[endgroup]
+Deploy artifact to AWS	Verify deployment	2026-11-29T07:57:10.4869121Z {
+Deploy artifact to AWS	Verify deployment	2026-11-29T07:57:10.4869496Z     "AcceptRanges": "bytes",
+Deploy artifact to AWS	Verify deployment	2026-11-29T07:57:10.4869847Z     "LastModified": "2026-11-29T07:57:10+00:00",
+Deploy artifact to AWS	Verify deployment	2026-11-29T07:57:10.4870217Z     "ContentLength": 403,
+Deploy artifact to AWS	Verify deployment	2026-11-29T07:57:10.4870503Z     "ETag": "\"ea720c43075109d96b7f0707325f9d2d\"",
+Deploy artifact to AWS	Verify deployment	2026-11-29T07:57:10.4870844Z     "ContentType": "text/html",
+Deploy artifact to AWS	Verify deployment	2026-11-29T07:57:10.4871212Z     "ServerSideEncryption": "AES256",
+Deploy artifact to AWS	Verify deployment	2026-11-29T07:57:10.4871520Z     "Metadata": {}
+Deploy artifact to AWS	Verify deployment	2026-11-29T07:57:10.4871767Z }
+Deploy artifact to AWS	Post Configure AWS credentials using OIDC	﻿2026-11-29T07:57:10.5859444Z Post job cleanup.
+Deploy artifact to AWS	Post Checkout repository	﻿2026-11-29T07:57:10.6942292Z Post job cleanup.
+Deploy artifact to AWS	Post Checkout repository	2026-11-29T07:57:10.7889529Z [command]/usr/bin/git version
+Deploy artifact to AWS	Post Checkout repository	2026-11-29T07:57:10.7939527Z git version 2.56.1
+Deploy artifact to AWS	Post Checkout repository	2026-11-29T07:57:10.7964759Z Temporarily overriding HOME='/home/runner/work/_temp/8acf902d-76d1-4b50-ba30-eed1718b103e' before making global git config changes
+Deploy artifact to AWS	Post Checkout repository	2026-11-29T07:57:10.7965936Z Adding repository directory to the temporary git global config as a safe directory
+Deploy artifact to AWS	Post Checkout repository	2026-11-29T07:57:10.7970481Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/secure-multi-account-platform/secure-multi-account-platform
+Deploy artifact to AWS	Post Checkout repository	2026-11-29T07:57:10.8015060Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Deploy artifact to AWS	Post Checkout repository	2026-11-29T07:57:10.8048824Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Deploy artifact to AWS	Post Checkout repository	2026-11-29T07:57:10.8332388Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Deploy artifact to AWS	Post Checkout repository	2026-11-29T07:57:10.8362153Z http.https://github.com/.extraheader
+Deploy artifact to AWS	Post Checkout repository	2026-11-29T07:57:10.8372313Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+Deploy artifact to AWS	Post Checkout repository	2026-11-29T07:57:10.8418381Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Deploy artifact to AWS	Post Checkout repository	2026-11-29T07:57:10.8715404Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Deploy artifact to AWS	Post Checkout repository	2026-11-29T07:57:10.8747041Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Deploy artifact to AWS	Complete job	﻿2026-11-29T07:57:10.9124345Z Cleaning up orphan processes
+Deploy artifact to AWS	Complete job	2026-11-29T07:57:10.9464833Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, aws-actions/configure-aws-credentials@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

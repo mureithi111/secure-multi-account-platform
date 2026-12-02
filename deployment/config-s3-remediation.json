@@ -1,0 +1,28 @@
+{
+  "ConfigRuleName": "secure-platform-s3-encryption-check",
+  "TargetType": "SSM_DOCUMENT",
+  "TargetId": "AWS-EnableS3BucketEncryption",
+  "TargetVersion": "1",
+  "Parameters": {
+    "BucketName": {
+      "ResourceValue": {
+        "Value": "RESOURCE_ID"
+      }
+    },
+    "SSEAlgorithm": {
+      "StaticValue": {
+        "Values": ["AES256"]
+      }
+    },
+    "AutomationAssumeRole": {
+      "StaticValue": {
+        "Values": [
+          "arn:aws:iam::345549356290:role/SecurePlatformConfigRemediationRole"
+        ]
+      }
+    }
+  },
+  "Automatic": true,
+  "MaximumAutomaticAttempts": 3,
+  "RetryAttemptSeconds": 60
+}

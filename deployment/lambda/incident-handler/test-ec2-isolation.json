@@ -1,0 +1,23 @@
+{
+  "version": "0",
+  "id": "capstone-ec2-isolation-event-001",
+  "detail-type": "GuardDuty Finding",
+  "source": "aws.guardduty",
+  "account": "345549356290",
+  "time": "2026-11-29T17:30:00Z",
+  "region": "us-east-1",
+  "detail": {
+    "id": "capstone-ec2-isolation-test-001",
+    "type": "UnauthorizedAccess:EC2/SSHBruteForce",
+    "severity": 8.0,
+    "title": "Capstone synthetic high-severity EC2 isolation test",
+    "accountId": "345549356290",
+    "region": "us-east-1",
+    "resource": {
+      "resourceType": "Instance",
+      "instanceDetails": {
+        "instanceId": "i-0ab7a887a4c060f82"
+      }
+    }
+  }
+}

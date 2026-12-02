@@ -1,0 +1,43 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "StoreIncidentFindings",
+      "Effect": "Allow",
+      "Action": "s3:PutObject",
+      "Resource": "arn:aws:s3:::secure-multi-account-platform-incidents-345549356290-us-east-1/*"
+    },
+    {
+      "Sid": "PublishSecurityIncidentNotifications",
+      "Effect": "Allow",
+      "Action": "sns:Publish",
+      "Resource": "arn:aws:sns:us-east-1:345549356290:secure-platform-security-incidents"
+    },
+    {
+      "Sid": "ValidateEC2IsolationTarget",
+      "Effect": "Allow",
+      "Action": "ec2:DescribeInstances",
+      "Resource": "*"
+    },
+    {
+      "Sid": "ApplyIsolationTagsToDedicatedTestInstanceOnly",
+      "Effect": "Allow",
+      "Action": "ec2:CreateTags",
+      "Resource": "arn:aws:ec2:us-east-1:345549356290:instance/i-0ab7a887a4c060f82",
+      "Condition": {
+        "StringEquals": {
+          "ec2:ResourceTag/Project": "secure-multi-account-platform",
+          "ec2:ResourceTag/IsolationEligible": "true"
+        },
+        "ForAllValues:StringEquals": {
+          "aws:TagKeys": [
+            "IsolationStatus",
+            "IsolationReason",
+            "IsolationFindingId",
+            "IsolationTimestamp"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+[
+    {
+        "logGroupName": "/aws/lambda/SecurePlatformIncidentHandler",
+        "creationTime": 1795949506982,
+        "metricFilterCount": 0,
+        "arn": "arn:aws:logs:us-east-1:345549356290:log-group:/aws/lambda/SecurePlatformIncidentHandler:*",
+        "storedBytes": 5863,
+        "kmsKeyId": "arn:aws:kms:us-east-1:345549356290:key/9c691184-c032-4d1c-b9ef-6578dab84f96",
+        "logGroupClass": "STANDARD",
+        "logGroupArn": "arn:aws:logs:us-east-1:345549356290:log-group:/aws/lambda/SecurePlatformIncidentHandler",
+        "deletionProtectionEnabled": false,
+        "bearerTokenAuthenticationEnabled": false
+    },
+    {
+        "logGroupName": "aws-waf-logs-secure-platform-app",
+        "creationTime": 1796067473952,
+        "retentionInDays": 7,
+        "metricFilterCount": 0,
+        "arn": "arn:aws:logs:us-east-1:345549356290:log-group:aws-waf-logs-secure-platform-app:*",
+        "storedBytes": 128041,
+        "kmsKeyId": "arn:aws:kms:us-east-1:345549356290:key/9c691184-c032-4d1c-b9ef-6578dab84f96",
+        "logGroupClass": "STANDARD",
+        "logGroupArn": "arn:aws:logs:us-east-1:345549356290:log-group:aws-waf-logs-secure-platform-app",
+        "deletionProtectionEnabled": false,
+        "bearerTokenAuthenticationEnabled": false
+    }
+]

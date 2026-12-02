@@ -1,0 +1,88 @@
+{
+    "Volumes": [
+        {
+            "AvailabilityZoneId": "use1-az1",
+            "Iops": 3000,
+            "Tags": [
+                {
+                    "Key": "ManagedBy",
+                    "Value": "Capstone"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "secure-multi-account-platform"
+                }
+            ],
+            "VolumeType": "gp3",
+            "MultiAttachEnabled": false,
+            "Throughput": 125,
+            "Operator": {
+                "Managed": false,
+                "HiddenByDefault": false
+            },
+            "VolumeArn": "arn:aws:ec2:us-east-1:345549356290:volume/vol-074b482403257f5de",
+            "OwnerId": "345549356290",
+            "VolumeId": "vol-074b482403257f5de",
+            "Size": 8,
+            "SnapshotId": "snap-07f0294e33b31d2c2",
+            "AvailabilityZone": "us-east-1a",
+            "State": "in-use",
+            "CreateTime": "2026-11-29T13:00:14.228000+00:00",
+            "Attachments": [
+                {
+                    "DeleteOnTermination": true,
+                    "EbsCardIndex": 0,
+                    "VolumeId": "vol-074b482403257f5de",
+                    "InstanceId": "i-0ab7a887a4c060f82",
+                    "Device": "/dev/xvda",
+                    "State": "attached",
+                    "AttachTime": "2026-11-29T13:00:14+00:00"
+                }
+            ],
+            "Encrypted": true,
+            "KmsKeyId": "arn:aws:kms:us-east-1:345549356290:key/b8e619ff-6313-4b9b-b449-8ad444bf5ca7"
+        },
+        {
+            "AvailabilityZoneId": "use1-az1",
+            "Iops": 3000,
+            "Tags": [
+                {
+                    "Key": "Phase",
+                    "Value": "5"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "secure-multi-account-platform"
+                }
+            ],
+            "VolumeType": "gp3",
+            "MultiAttachEnabled": false,
+            "Throughput": 125,
+            "Operator": {
+                "Managed": false,
+                "HiddenByDefault": false
+            },
+            "VolumeArn": "arn:aws:ec2:us-east-1:345549356290:volume/vol-09f4d03a5a45150dd",
+            "OwnerId": "345549356290",
+            "VolumeId": "vol-09f4d03a5a45150dd",
+            "Size": 8,
+            "SnapshotId": "snap-07f0294e33b31d2c2",
+            "AvailabilityZone": "us-east-1a",
+            "State": "in-use",
+            "CreateTime": "2026-11-30T19:24:22.431000+00:00",
+            "Attachments": [
+                {
+                    "DeleteOnTermination": true,
+                    "EbsCardIndex": 0,
+                    "VolumeId": "vol-09f4d03a5a45150dd",
+                    "InstanceId": "i-0f02524ce4e9e9453",
+                    "Device": "/dev/xvda",
+                    "State": "attached",
+                    "AttachTime": "2026-11-30T19:24:22+00:00"
+                }
+            ],
+            "Encrypted": true,
+            "KmsKeyId": "arn:aws:kms:us-east-1:345549356290:key/b8e619ff-6313-4b9b-b449-8ad444bf5ca7"
+        }
+    ]
+}

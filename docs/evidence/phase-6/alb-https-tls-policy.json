@@ -1,0 +1,36 @@
+{
+    "Listeners": [
+        {
+            "ListenerArn": "arn:aws:elasticloadbalancing:us-east-1:345549356290:listener/app/secure-platform-app-alb/16ed1f54a0d80a58/e324855d51042680",
+            "LoadBalancerArn": "arn:aws:elasticloadbalancing:us-east-1:345549356290:loadbalancer/app/secure-platform-app-alb/16ed1f54a0d80a58",
+            "Port": 443,
+            "Protocol": "HTTPS",
+            "Certificates": [
+                {
+                    "CertificateArn": "arn:aws:acm:us-east-1:345549356290:certificate/ee5a39ff-8e88-4fbd-aa93-88638cbba862"
+                }
+            ],
+            "SslPolicy": "ELBSecurityPolicy-TLS13-1-2-2021-06",
+            "DefaultActions": [
+                {
+                    "Type": "forward",
+                    "TargetGroupArn": "arn:aws:elasticloadbalancing:us-east-1:345549356290:targetgroup/SecurePlatform-App-TG/74049829d796af37",
+                    "ForwardConfig": {
+                        "TargetGroups": [
+                            {
+                                "TargetGroupArn": "arn:aws:elasticloadbalancing:us-east-1:345549356290:targetgroup/SecurePlatform-App-TG/74049829d796af37",
+                                "Weight": 1
+                            }
+                        ],
+                        "TargetGroupStickinessConfig": {
+                            "Enabled": false
+                        }
+                    }
+                }
+            ],
+            "MutualAuthentication": {
+                "Mode": "off"
+            }
+        }
+    ]
+}

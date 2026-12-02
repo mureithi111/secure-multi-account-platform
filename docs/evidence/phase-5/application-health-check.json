@@ -1,0 +1,5 @@
+{
+    "Status": "Success",
+    "Output": "NGINX_STATUS=active\nHEALTH_ENDPOINT=404\nAPPLICATION_PAGE=Secure Multi-Account Cloud Platform\n",
+    "Errors": ""
+}

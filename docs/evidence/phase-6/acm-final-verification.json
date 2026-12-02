@@ -1,0 +1,10 @@
+{
+    "Status": "ISSUED",
+    "Type": "IMPORTED",
+    "Domain": "secure-platform-app-alb-1364684500.us-east-1.elb.amazonaws.com",
+    "NotAfter": "2027-12-01T19:47:46+03:00",
+    "RenewalEligibility": "INELIGIBLE",
+    "InUseBy": [
+        "arn:aws:elasticloadbalancing:us-east-1:345549356290:loadbalancer/app/secure-platform-app-alb/16ed1f54a0d80a58"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "StartIncidentResponseStateMachineOnly",
+      "Effect": "Allow",
+      "Action": "states:StartExecution",
+      "Resource": "arn:aws:states:us-east-1:345549356290:stateMachine:SecurePlatformIncidentResponse"
+    }
+  ]
+}

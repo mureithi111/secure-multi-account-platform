@@ -1,0 +1,10 @@
+{
+    "stateMachines": [
+        {
+            "stateMachineArn": "arn:aws:states:us-east-1:345549356290:stateMachine:SecurePlatformIncidentResponse",
+            "name": "SecurePlatformIncidentResponse",
+            "type": "STANDARD",
+            "creationDate": "2026-11-29T14:11:01.045000+03:00"
+        }
+    ]
+}

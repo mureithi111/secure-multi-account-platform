@@ -1,0 +1,12 @@
+{
+    "CopySourceVersionId": "96QIwDAUOViRcLphBAplc68Rnu4VlksG",
+    "VersionId": "BITOoURPa9Xqz0nrP_GfL5q1lGk5j3sq",
+    "ServerSideEncryption": "aws:kms",
+    "SSEKMSKeyId": "arn:aws:kms:us-east-1:345549356290:key/9c691184-c032-4d1c-b9ef-6578dab84f96",
+    "CopyObjectResult": {
+        "ETag": "\"239a68de08dfa81c9aed3b5bafbfe345\"",
+        "LastModified": "2026-12-01T17:25:51+00:00",
+        "ChecksumType": "FULL_OBJECT",
+        "ChecksumCRC32": "bn3afA=="
+    }
+}

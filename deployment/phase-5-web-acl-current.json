@@ -1,0 +1,63 @@
+{
+    "WebACL": {
+        "Name": "SecurePlatformAppWebACL",
+        "Id": "acbc68bf-b6f3-46e8-ba26-a1819e4617ac",
+        "ARN": "arn:aws:wafv2:us-east-1:345549356290:regional/webacl/SecurePlatformAppWebACL/acbc68bf-b6f3-46e8-ba26-a1819e4617ac",
+        "DefaultAction": {
+            "Allow": {}
+        },
+        "Description": "Phase 5 application protection with AWS managed common rules and IP rate limiting",
+        "Rules": [
+            {
+                "Name": "AWSManagedCommonRuleSet",
+                "Priority": 0,
+                "Statement": {
+                    "ManagedRuleGroupStatement": {
+                        "VendorName": "AWS",
+                        "Name": "AWSManagedRulesCommonRuleSet"
+                    }
+                },
+                "OverrideAction": {
+                    "None": {}
+                },
+                "VisibilityConfig": {
+                    "SampledRequestsEnabled": true,
+                    "CloudWatchMetricsEnabled": true,
+                    "MetricName": "AWSManagedCommonRuleSet"
+                }
+            },
+            {
+                "Name": "RateLimit100RequestsPer5Minutes",
+                "Priority": 1,
+                "Statement": {
+                    "RateBasedStatement": {
+                        "Limit": 100,
+                        "EvaluationWindowSec": 300,
+                        "AggregateKeyType": "IP"
+                    }
+                },
+                "Action": {
+                    "Block": {}
+                },
+                "VisibilityConfig": {
+                    "SampledRequestsEnabled": true,
+                    "CloudWatchMetricsEnabled": true,
+                    "MetricName": "RateLimit100RequestsPer5Minutes"
+                }
+            }
+        ],
+        "VisibilityConfig": {
+            "SampledRequestsEnabled": true,
+            "CloudWatchMetricsEnabled": true,
+            "MetricName": "SecurePlatformAppWebACL"
+        },
+        "Capacity": 702,
+        "ManagedByFirewallManager": false,
+        "LabelNamespace": "awswaf:345549356290:webacl:SecurePlatformAppWebACL:",
+        "RetrofittedByFirewallManager": false,
+        "OnSourceDDoSProtectionConfig": {
+            "ALBLowReputationMode": "ACTIVE_UNDER_DDOS"
+        }
+    },
+    "LockToken": "188a71ff-3b23-49e9-883f-ee91bfe03f49"
+}
